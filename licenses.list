@@ -224,6 +224,8 @@ Mont-TSSE:	LICENSE.montage
 panthor:	LICENCE.mali_csffw
 isp:		LICENSE.amdisp
 qaic:		LICENSE.qcom qcom/NOTICE.txt
+qcusb4:		LICENSE.qcom-2 NOTICE.qcom-usb4
+mali-vpu:	LICENCE.mali_csffw_vpu
 ish:		LICENSE.intel LICENCE.lenovo LICENCE.HP LICENSE.dell
 qdu100:		LICENSE.qcom qcom/NOTICE.txt
 intel_vpu:	LICENSE.intel_vpu
