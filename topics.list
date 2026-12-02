@@ -232,6 +232,8 @@ Mont-TSSE:	platform
 panthor:	platform
 isp:		amdgpu		amdgpu
 qaic:		qcom
+qcusb4:		qcom
+mali-vpu:	platform
 ish:		intel		intel-ish-ipc
 qdu100:		qcom
 intel_vpu:	intel
